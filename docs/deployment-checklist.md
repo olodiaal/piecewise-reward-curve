@@ -9,3 +9,12 @@
 - Verify `rewardBetween` reverts when the start time is greater than the end time.
 - Transfer ownership only after the point set is reviewed.
 - Publish the ABI and the deployment block number with the release notes.
+
+## Worked example
+
+For points `(0, 0)`, `(100, 1_000)`, and `(200, 3_000)`:
+
+- `emissionAt(50)` returns `500`.
+- `emissionAt(150)` returns `2_000`.
+- `emissionAt(250)` returns `3_000`.
+- `rewardBetween(50, 150)` returns `1_500`.
